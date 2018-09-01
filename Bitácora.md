@@ -5,8 +5,8 @@
 * Sábado 01/08/2018
     * 9:00 AM - 12:00:
         * Creación del tablero de juego.
-    * 16:25-...:
-        * 
+    * 16:25-5:26:
+        * Funcionalidad de dibujar lineas dados dos puntos.
 
 # Fabián
 
