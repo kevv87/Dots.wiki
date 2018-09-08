@@ -1,12 +1,20 @@
 # Kevin
 * Miércoles 29/08/2018
-    *  9:30 PM - 12:00 AM:
+    *  21:30-00:00 AM:
         * Reunión: Creación de la lista de tareas, división por criticalidad, plan de iteraciones, plan semanal y distribución de tareas.
 * Sábado 01/08/2018
-    * 9:00 - 12:00:
+    * 9:00-12:00:
         * Creación del tablero de juego.
     * 16:25-5:26:
         * Funcionalidad de dibujar lineas dados dos puntos.
+* Miércoles 05/08/2018:
+    * 8:00-12:00:
+        * Inicios de la funcionalidad de rellenar áreas dados los puntos que las componen
+        * Correción de errores
+* Viernes 07/08/2018:
+    * 18:00-21:42:
+        * Finalización de la funcionalidad de rellenar áreas dados los puntos que las componen.
+        * Mejoras en modularidad
 
 # Fabián
 
