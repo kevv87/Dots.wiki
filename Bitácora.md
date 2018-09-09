@@ -16,9 +16,12 @@
         * Finalización de la funcionalidad de rellenar áreas dados los puntos que las componen.
         * Mejoras en modularidad
 * Domingo 09/08/2018:
-    * 1:30-2:53 AM:
+    * 1:30-2:53:
         * Inicio de event handling
         * Identificación del punto donde se clickea.
+    * 3:00-3:40:
+        * Se pueden crear lineas entre puntos cercanos
+        * Limpieza de codigo
 
 # Fabián
 
