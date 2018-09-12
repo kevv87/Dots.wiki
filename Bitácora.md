@@ -22,6 +22,12 @@
     * 3:00-3:40:
         * Se pueden crear lineas entre puntos cercanos
         * Limpieza de codigo
+* Lunes 10/08/2018:
+    * 20:00 - 22:00 :
+        * Reunión semanal para la distribución de más tareas y la explicación del código hasta la fecha.
+* Miercoles 12/08/2018:
+    * 2:15-3:20:
+        * Entendiendo y haciendo pruebas de sockets.
 
 # Fabián
 
