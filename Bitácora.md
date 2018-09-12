@@ -1,6 +1,6 @@
 # Kevin
 * Miércoles 29/08/2018
-    *  21:30-00:00 AM:
+    *  21:30-00:00:
         * Reunión: Creación de la lista de tareas, división por criticalidad, plan de iteraciones, plan semanal y distribución de tareas.
 * Sábado 01/08/2018
     * 9:00-12:00:
@@ -28,6 +28,8 @@
 * Miercoles 12/08/2018:
     * 2:15-3:20:
         * Entendiendo y haciendo pruebas de sockets.
+    * 9:30-10:30:
+        * Últimas pruebas aisladas con sockets, listo para empezar a implementarlos en la app.
 
 # Fabián
 
