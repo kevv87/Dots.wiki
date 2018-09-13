@@ -1,3 +1,4 @@
+###### A continuación presentamos la bitácora de trabajo, dividida por integrantes:
 # Kevin
 * Miércoles 29/08/2018
     *  21:30-00:00:
