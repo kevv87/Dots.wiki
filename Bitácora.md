@@ -30,6 +30,9 @@
         * Entendiendo y haciendo pruebas de sockets.
     * 9:30-10:30:
         * Últimas pruebas aisladas con sockets, listo para empezar a implementarlos en la app.
+* Jueves 13/09/2018:
+    * 5:00-6:11:
+        * Bases de la implementacion de sockets.
 
 # Fabián
 
