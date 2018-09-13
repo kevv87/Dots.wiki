@@ -32,5 +32,13 @@
         * Últimas pruebas aisladas con sockets, listo para empezar a implementarlos en la app.
 
 # Fabián
+* Miércoles 12/09/2018:
+    * 14:30 - 17:00 : 
+        * Finalicé funcionalidad básica de Matriz lógica
+    * 18:00 - 23:00 : 
+        * Investigación de formato JSON (librería Jackson).
+
+
+
 
 # Cvaz
