@@ -32,13 +32,30 @@
         * Últimas pruebas aisladas con sockets, listo para empezar a implementarlos en la app.
 
 # Fabián
+
+* Miércoles 29/08/2018
+    *  21:30-00:00 :
+        * Reunión: Creamos la lista de features, división por criticalidad, plan de iteraciones, plan semanal y distribución de tareas.
+
+* Jueves 30/08/2019 :  
+    *  21:30-22:30 :
+        * Reunión: Creé las diferentes clases que componen la Matriz (lista de listas).
+
+* Lunes 10/08/2018:
+    * 20:00 - 22:00 :
+        * Reunión semanal para la distribución de más tareas y la explicación del código hasta la fecha.
+
+* Martes 11/09/2018:
+    * 11:30 - 12:00 : 
+        * Consulta con el profesor sobre Matriz lógica.
+    * 19:30 - 22:00 : 
+        * Redefiní Matriz lógica.
+
 * Miércoles 12/09/2018:
     * 14:30 - 17:00 : 
         * Finalicé funcionalidad básica de Matriz lógica
     * 18:00 - 23:00 : 
         * Investigación de formato JSON (librería Jackson).
-
-
 
 
 # Cvaz
