@@ -61,5 +61,12 @@
     * 18:00 - 23:00 : 
         * Investigación de formato JSON (librería Jackson).
 
+* Jueves 13/09/2018:
+    * 9:30 - 12:00 : 
+        * Me reuní con Zeledón, reportamos avances. Pruebas de codificación y decodificación Json.
+
+     *13:30 - 15:00 : 
+         * Acoplamento de Json en Sockets. Envían y reciben información en este formato.
+
 
 # Cvaz
