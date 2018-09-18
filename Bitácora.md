@@ -34,6 +34,11 @@
 * Jueves 13/09/2018:
     * 5:00-6:11:
         * Bases de la implementacion de sockets.
+* Lunes 17/09/2018:
+    * 21:00 - 23:59:
+        * Afinamiento y comprensión de json.
+        * Uniendo json y sockets.
+
 
 # Fabián
 
