@@ -52,6 +52,9 @@
         * Implementación de la cola de jugadores
         * Creación de hilos para manejar el juego y la cola de jugadores
         * Pruebas finales con la cola de jugadores.
+    * 5:10 - 7:00:
+        * Merging branch sockets con branch json.
+        * Solucionando conflictos de ambas branches.
 # Fabián
 
 * Miércoles 29/08/2018
