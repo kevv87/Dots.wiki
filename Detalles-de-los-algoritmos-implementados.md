@@ -1,0 +1,3 @@
+## Mensaje de cliente a servidor
+* Problema: El cliente identifica los puntos con ids, de 0 a 63. El servidor identifica los puntos con pares ordenados, de 0,0 a 8,8. El cliente debe pasar los ids de los puntos y el servidor debe tomar el id y convertirlo a par ordenado.
+* Solución: El cliente suma 1 al id del punto, lo convierte a base 8, lo pasa al server y el server lo divide entre 10(8). En síntesis, la comunicación de puntos entre server y client 
