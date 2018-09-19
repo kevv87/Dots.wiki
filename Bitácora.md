@@ -38,8 +38,20 @@
     * 21:00 - 23:59:
         * Afinamiento y comprensión de json.
         * Uniendo json y sockets.
-
-
+* Martes 18/09/2018:
+    * 19:00 -23:59
+        * Reunion en el laimi para programar
+        * Investigacion sobre maneras para comunicar arduino con java
+        * Pruebas sobre la libreria RXTX
+* Miércoles 19/09/2018:
+    * 00:00-02:00:
+        * Implementación de la librería RXTX en el proyecto.
+        * Pruebas simples con un arduino.
+    * 02:00-05:10:
+        * Creación de la cola de jugadores
+        * Implementación de la cola de jugadores
+        * Creación de hilos para manejar el juego y la cola de jugadores
+        * Pruebas finales con la cola de jugadores.
 # Fabián
 
 * Miércoles 29/08/2018
