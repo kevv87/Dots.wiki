@@ -9,6 +9,11 @@ Los puntos que una cierta figura otorga están determinados por:
 
 Gana el jugador con más puntos cuando ya no haya manera de realizar más conexiones.
 
+### Diagrama de clases
+El siguiente es el diagrama de clases inicial del proyecto, en formato UML:
+![Diagrama de clases inicial](https://imgur.com/a/0mPCOiS)
+
+
 ## La pantalla de espera
 El juego es multijugador, pero solo dos jugadores tienen acceso a la pantalla del juego, antes de empezar a jugar los jugadores tienen que esperar a que la partida activa termine y ser emparejados con otro jugador. 
 
