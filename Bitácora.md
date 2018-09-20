@@ -90,50 +90,48 @@
 
 # Cvaz
 * Miércoles 29/08/2018
-    *  21:30-00:00 :
-        * Reunión para definir la lista de features, divirles por criticalidad, plan de iteraciones, plan semanal y         
+    *   21:30-00:00 :
+        *  Reunión para definir la lista de features, divirles por criticalidad, plan de iteraciones, plan semanal y         
         distribución de tareas.
-* Viernes 07/09/2018:
-    *8:00 - 14:30 :
-        *Análisis del problema y posibles propuestas para determinar cierre de figuras.
-    *21:00 - 24:00 :
-        *Descarte de propuestas problemáticas y mejoras lógicas al algoritmo planeado.
-*Sábado 08/09/2018:
-    *17:30 - 23:00 :
-        *Determinación de las clases necesarias para crear el algoritmo ideado
-        *Búsqueda de acomplamiento con el resto las clases ya definidas.
-        *Creación de las clases totalmente nuevas o distintas a las de la Interfaz.
-        *Investigación de generics en Java, uso e implementación.
-        *Adaptación de las clases Nodo y Lista para funcionar por medio de generics.
-*Domingo 09/09/2018:
-    *18:45 - 19:10 : 
-        *Investigación del versionamiento en Git a través de NetBeans.
+*  Viernes 07/09/2018:
+    * 8:00 - 14:30 :
+        * Análisis del problema y posibles propuestas para determinar cierre de figuras.
+    * 21:00 - 24:00 :
+        * Descarte de propuestas problemáticas y mejoras lógicas al algoritmo planeado.
+* Sábado 08/09/2018:
+    * 17:30 - 23:00 :
+        * Determinación de las clases necesarias para crear el algoritmo ideado
+        * Búsqueda de acomplamiento con el resto las clases ya definidas.
+        * Creación de las clases totalmente nuevas o distintas a las de la Interfaz.
+        * Investigación de generics en Java, uso e implementación.
+        * Adaptación de las clases Nodo y Lista para funcionar por medio de generics.
+* Domingo 09/09/2018:
+    * 18:45 - 19:10 : 
+        * Investigación del versionamiento en Git a través de NetBeans.
 * Lunes 10/09/2018:
-    *20:00 - 22:00 :
+    * 20:00 - 22:00 :
         * Reunión semanal para la distribución de más tareas y la explicación del código hecho por cada miembro del                                                     
         equipo.
-*Miércoles 12/09/2018:
-    *19:30 - 0:00 :
-        *Creación de estructuras de datos para manejo de lógica.
-        *Investigación de lógica detrás de algoritmos Pathfinders famosos y de uso común.
-*Jueves 13/09/2018:
-    *21:00 - 0:00 : 
-        *Validación de dos de los seis casos posibles para cerrar una figura.
-*Viernes 14/09/2018:
-    *5:00 - 23:00 :
-        *Validación de cuatro de los seis casos posibles para cerrar una figura.
-        *Corrección de detalles en lógica y recopilación de puntos en el camino del cierre de figuras.
-*Sábado 15/09/2018:
-    *16:20 - 18:05 :
-        *Reunión con Fabián Crawford para unir programas de Interfaz, Sockets e interacción del usuario con el algoritmo.
-*Lunes 17/09/2018:
-    *11:30 - 12:00 :
-        *Reunión con el profesor para analizar la viabilidad del código definido.
-    *22:00 - 0:00 :
-        *Documentación de las clases y los métodos definidos.
-*Martes 18/09/2018:
-    *19:30 - 0:00 :
-        *Reunión con el equipo para planificar unificación de los paquetes y clases.
-        *Validación de caso cinco de los seis posibles para cerrar una figura.
-
-
+* Miércoles 12/09/2018:
+    * 19:30 - 0:00 :
+        * Creación de estructuras de datos para manejo de lógica.
+        * Investigación de lógica detrás de algoritmos Pathfinders famosos y de uso común.
+* Jueves 13/09/2018:
+    * 21:00 - 0:00 : 
+        * Validación de dos de los seis casos posibles para cerrar una figura.
+* Viernes 14/09/2018:
+    * 5:00 - 23:00 :
+        * Validación de cuatro de los seis casos posibles para cerrar una figura.
+        * Corrección de detalles en lógica y recopilación de puntos en el camino del cierre de figuras.
+* Sábado 15/09/2018:
+    * 16:20 - 18:05 :
+        * Reunión con Fabián Crawford para unir programas de Interfaz, Sockets e interacción del usuario con el algoritmo.
+* Lunes 17/09/2018:
+    * 11:30 - 12:00 :
+        * Reunión con el profesor para analizar la viabilidad del código definido.
+    * 22:00 - 0:00 :
+        * Documentación de las clases y los métodos definidos.
+* Martes 18/09/2018:
+    * 19:30 - 0:00 :
+        * Reunión con el equipo para planificar unificación de los paquetes y clases.
+        * Validación de caso cinco de los seis posibles para cerrar una figura.
