@@ -11,7 +11,7 @@ Gana el jugador con más puntos cuando ya no haya manera de realizar más conexi
 
 ### Diagrama de clases
 El siguiente es el diagrama de clases inicial del proyecto, en formato UML:
-![Diagrama de clases inicial](https://imgur.com/a/0mPCOiS)
+![Diagrama de clases inicial](https://user-images.githubusercontent.com/20309231/45789265-030c5680-bc3c-11e8-8d77-298fa0bc5bc8.png)
 
 
 ## La pantalla de espera
