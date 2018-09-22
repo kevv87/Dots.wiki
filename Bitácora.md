@@ -3,30 +3,30 @@
 * Miércoles 29/08/2018
     *  21:30-00:00:
         * Reunión: Creación de la lista de tareas, división por criticalidad, plan de iteraciones, plan semanal y distribución de tareas.
-* Sábado 01/08/2018
+* Sábado 01/09/2018
     * 9:00-12:00:
         * Creación del tablero de juego.
     * 16:25-5:26:
         * Funcionalidad de dibujar lineas dados dos puntos.
-* Miércoles 05/08/2018:
+* Miércoles 05/09/2018:
     * 8:00-12:00:
         * Inicios de la funcionalidad de rellenar áreas dados los puntos que las componen
         * Correción de errores
-* Viernes 07/08/2018:
+* Viernes 07/09/2018:
     * 18:00-21:42:
         * Finalización de la funcionalidad de rellenar áreas dados los puntos que las componen.
         * Mejoras en modularidad
-* Domingo 09/08/2018:
+* Domingo 09/09/2018:
     * 1:30-2:53:
         * Inicio de event handling
         * Identificación del punto donde se clickea.
     * 3:00-3:40:
         * Se pueden crear lineas entre puntos cercanos
         * Limpieza de codigo
-* Lunes 10/08/2018:
+* Lunes 10/09/2018:
     * 20:00 - 22:00 :
         * Reunión semanal para la distribución de más tareas y la explicación del código hasta la fecha.
-* Miercoles 12/08/2018:
+* Miercoles 12/09/2018:
     * 2:15-3:20:
         * Entendiendo y haciendo pruebas de sockets.
     * 9:30-10:30:
@@ -55,6 +55,15 @@
     * 5:10 - 7:00:
         * Merging branch sockets con branch json.
         * Solucionando conflictos de ambas branches.
+    * 19:00 - 23:59:
+        * Iniciando con la conexion de la interfaz con clientes y servidor.
+* Jueves 20/09/2018:
+    * 00:00-3:01 (Todos):
+        * Errores mayores encontrados para conectar la interfaz con los clientes y el servidor.
+        * Replanteacion del problema y discusión de ideas útiles
+* Viernes 21/09/2018:
+    * 21:35-23:59:
+        * Avances grandes en la unificación del juego, la interfaz y el server. Prácticamente acabado.
 # Fabián
 
 * Miércoles 29/08/2018
