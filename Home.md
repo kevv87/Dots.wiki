@@ -11,6 +11,7 @@ Gana el jugador con más puntos cuando ya no haya manera de realizar más conexi
 
 
 ### Diagrama de Componentes
+A continuación se muestra el diagrama de Componentes utilizado:
 ![diagramacomponentes](https://user-images.githubusercontent.com/38987619/46238163-ba911f00-c346-11e8-837a-b48ada52a8ff.png)
 
 ### Diagrama de clases
