@@ -64,6 +64,19 @@
 * Viernes 21/09/2018:
     * 21:35-23:59:
         * Avances grandes en la unificación del juego, la interfaz y el server. Prácticamente acabado.
+
+* Lunes 24/09/2018:
+    *20:00-23:59:
+        * Cambiando de swing a javafx
+* Martes 25/09/2018:
+    * 20:00-23:59 (todos):
+        * Cambio a javafx finalizado.
+        * Resolviendo problemas de unificación
+* Jueves 27/09/2018:
+    * 00:00 - 2:30:
+        * Inicio de selección de imagen y comunicación del oponente a cada cliente
+    * 7:00 - 9:00:
+        * Finalización de la selección de imagen y la comunicación del oponente a cada cliente
 # Fabián
 
 * Miércoles 29/08/2018
