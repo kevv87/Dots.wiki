@@ -11,7 +11,7 @@ Gana el jugador con más puntos cuando ya no haya manera de realizar más conexi
 
 
 ### Diagrama de Componentes
-[Blank Diagram.pdf](https://github.com/kevv87/Dots/files/2430039/Blank.Diagram.pdf)
+![diagramacomponentes](https://user-images.githubusercontent.com/38987619/46238163-ba911f00-c346-11e8-837a-b48ada52a8ff.png)
 
 ### Diagrama de clases
 El siguiente es el diagrama de clases inicial del proyecto, en formato UML:
