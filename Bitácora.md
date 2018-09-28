@@ -66,7 +66,7 @@
         * Avances grandes en la unificación del juego, la interfaz y el server. Prácticamente acabado.
 
 * Lunes 24/09/2018:
-    *20:00-23:59:
+    * 20:00-23:59:
         * Cambiando de swing a javafx
 * Martes 25/09/2018:
     * 20:00-23:59 (todos):
