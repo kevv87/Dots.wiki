@@ -20,7 +20,7 @@ El siguiente es el diagrama de clases inicial del proyecto, en formato UML:
 
 
 
-## La pantalla de espera
+## Pantalla del juego
 El juego es multijugador, pero solo dos jugadores tienen acceso a la pantalla del juego, antes de empezar a jugar los jugadores tienen que esperar a que la partida activa termine y ser emparejados con otro jugador. 
 
 Siempre juegan los primeros dos jugadores en entrar a la cola de espera.
