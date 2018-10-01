@@ -1,3 +1,13 @@
 ## Mensaje de cliente a servidor
 * Problema: El cliente identifica los puntos con ids, de 0 a 63. El servidor identifica los puntos con pares ordenados, de 0,0 a 8,8. El cliente debe pasar los ids de los puntos y el servidor debe tomar el id y convertirlo a par ordenado.
 * Solución: El cliente suma 1 al id del punto, lo convierte a base 8, lo pasa al server y el server lo divide entre 10(8). En síntesis, la comunicación de puntos entre server y client 
+## Identificación de figuras
+* Problema: A lo largo de la ejecución del juego, se van a formar distintas figuras. Crear un recorrido a partir de una sola figura no resultaba mayor problema pues se resolvía iterando varias veces y añadiendo los puntos por los que pasaba a una lista; sin embargo, cuando un segmento unía dos figuras distintas o presentaba bifurcaciones en su camino, era posible cerrar la figura por muchos caminos distintos, siendo solo uno el correcto.
+* Solución: Se creó un algoritmo que recorre a caminos través de puntos gracias a una lista de conexiones que cada punto posee, validando por 3 casos generales que podían ocurrir:
+1.  Si el punto donde se encuentra tiene una sola conexion, debe seguir por este único camino.
+2. Si el punto pertenece a una figura cerrada: en este caso, si la figura contiene al origen del camino, se cerró la figura; en caso contrario, continua recorriendo puntos pero desde los vértices de la figura (de esta forma no debe recorrer la figura), por medio de una funcion recursiva que trata de volver al origen desde los vértices.
+3. Si el punto no pertenece a una figura cerrada y tiene más de una conexión: en este caso escoge una, realiza una llamada recursiva para irse por la ruta en cuestión y si logra volver al origen, termina la ejecución; en caso contrario, toma las siguentes.
+Al cerrar, genera un nuevo perimetro y si comparte un punto con otra figura, se suman los perímetros como uno nuevo y se eliminar los otros dos; esto me permite continuar con el flujo lógico de las validaciones. Además de lo anterior, como el camino salta entre vértices, esto hace que solo exista una forma posible de llegar al origen.
+## Calculo puntaje
+* Problema: al cerrar figuras, se asigna un puntaje por cantidad de segmentos hechos; no obstante, el puntaje para un cuadrado y una figura con forma de rayo, por complejidad, no deberían tener el mismo puntaje aunque la cantidad de segmentos haya sido la misma.
+* Solución: se creó un algoritmo que determinara la cántidad de vértices o "quiebres" presentes en una figura, lo cual se abstrae como la complejidad de la figura. Por cada vértice se le suma un punto extra al puntaje total.
