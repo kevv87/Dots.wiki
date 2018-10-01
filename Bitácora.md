@@ -109,6 +109,52 @@
     *13:30 - 15:00 : 
         * Acoplamento de Json en Sockets. Envían y reciben información en este formato.
 
+* Sábado 15/09/2018:
+    * 17:00 - 20:59:
+        *Diseño de caja (para Hardware)
+
+* Lunes 17/09/2018:
+    * 21:00 - 23:59:
+        * Afinamiento y comprensión de json.
+
+* Martes 18/09/2018:
+    * 19:00 -23:59
+        * Reunion en el laimi para programar.
+        * Impresión de prueba de caja.
+  
+* Jueves 20/09/2018:
+    * 00:00-3:01 (Todos):
+        * Errores mayores encontrados para conectar la interfaz con los clientes y el servidor.
+        * Replanteo del problema y discusión de ideas útiles.
+
+* Viernes 21/09/2018:
+    * 21:35-23:59:
+        * Avances grandes en la unificación del juego, la interfaz y el server. Prácticamente acabado.
+
+* Lunes 24/09/2018:
+    * 20:00-23:59:
+        * Trabajo con la lógica
+        * Pasando TODA la comunicación a Json
+
+* Martes 25/09/2018:
+    * 20:00-23:59 (todos):
+        * Impresión final de cajas.
+        * Trabajo con la lógica de la matriz.
+
+* Jueves 27/09/2018:
+    * 00:00 - 2:30:
+        * Diseño de Diagrama de componentes
+    * 7:00 - 9:00:
+        * Trabajo con la lógica de la matriz.
+
+*Viernes 28/09/2018:
+    * 19:00 pm - 12:30 am:
+        * Trabajo con la lógica de la matriz.
+
+*Domingo 30/09/2018:
+    * 10:00 pm - 7:30 del 1/10/2017:
+        * Debbugear!
+
 
 # Cvaz
 * Miércoles 29/08/2018
