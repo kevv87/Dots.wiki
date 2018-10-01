@@ -147,11 +147,11 @@
     * 7:00 - 9:00:
         * Trabajo con la lógica de la matriz.
 
-*Viernes 28/09/2018:
+* Viernes 28/09/2018:
     * 19:00 pm - 12:30 am:
         * Trabajo con la lógica de la matriz.
 
-*Domingo 30/09/2018:
+* Domingo 30/09/2018:
     * 10:00 pm - 7:30 del 1/10/2017:
         * Debbugear!
 
