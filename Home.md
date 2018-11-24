@@ -3,7 +3,7 @@ Dots es un juego multijugador con un enfoque didáctico. Este proyecto forma par
 ## El juego
 En el juego se tiene una malla de puntos, cada jugador puede trazar una linea entre puntos adyacentes por turno, al jugador que cierre una figura (sin importar si es regular o no) se le añaden los puntos que dicha figura da. 
 
-Los puntos que una cierta figura otorga están determinados por:
+Los puntos, que una cierta figura otorga, están determinados por:
 * Cantidad de segmentos de los que está compuesta la figura.
 * Complejidad de la figura.
 
